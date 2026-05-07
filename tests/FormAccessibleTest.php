@@ -14,6 +14,13 @@ use Mockery as m;
 
 class FormAccessibleTest extends PHPUnit\Framework\TestCase
 {
+    protected $now;
+    protected $modelData;
+    protected $urlGenerator;
+    protected $viewFactory;
+    protected $htmlBuilder;
+    protected $formBuilder;
+
     protected function setUp(): void
     {
         Capsule::table('models')->truncate();
@@ -22,15 +29,15 @@ class FormAccessibleTest extends PHPUnit\Framework\TestCase
         $this->now = Carbon::now();
 
         $this->modelData = [
-          'string'     => 'abcdefghijklmnop',
-          'email'      => 'tj@tjshafer.com',
-          'address'    => [
-              'street' => 'abcde st'
-          ],
-          'array'      => [1, 2, 3,],
-          'transform_key' => 'testing testing',
-          'created_at' => $this->now,
-          'updated_at' => $this->now,
+            'string'     => 'abcdefghijklmnop',
+            'email'      => 'tj@tjshafer.com',
+            'address'    => [
+                'street' => 'abcde st'
+            ],
+            'array'      => [1, 2, 3,],
+            'transform_key' => 'testing testing',
+            'created_at' => $this->now,
+            'updated_at' => $this->now,
         ];
 
         $this->urlGenerator = new UrlGenerator(new RouteCollection(), Request::create('/foo', 'GET'));

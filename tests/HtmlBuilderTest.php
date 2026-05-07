@@ -10,6 +10,10 @@ use Mockery as m;
 class HtmlBuilderTest extends PHPUnit\Framework\TestCase
 {
 
+    protected $urlGenerator;
+    protected $viewFactory;
+    protected $htmlBuilder;
+
     /**
      * Setup the test environment.
      */
@@ -28,8 +32,8 @@ class HtmlBuilderTest extends PHPUnit\Framework\TestCase
     public function testDl()
     {
         $list = [
-          'foo'  => 'bar',
-          'bing' => 'baz',
+            'foo'  => 'bar',
+            'bing' => 'baz',
         ];
 
         $attributes = ['class' => 'example'];

@@ -1,12 +1,20 @@
-![LaravelCollective HTML](LaravelCollectiveHTML-banner.png)
+# HMdev1 HTML & Forms for Laravel
 
-[![Build Status](https://travis-ci.org/LaravelCollective/html.svg)](https://travis-ci.org/LaravelCollective/html)
-[![Total Downloads](https://poser.pugx.org/LaravelCollective/html/downloads)](https://packagist.org/packages/laravelcollective/html)
-[![Latest Stable Version](https://poser.pugx.org/LaravelCollective/html/v/stable.svg)](https://packagist.org/packages/laravelcollective/html)
-[![Latest Unstable Version](https://poser.pugx.org/LaravelCollective/html/v/unstable.svg)](https://packagist.org/packages/laravelcollective/html)
-[![License](https://poser.pugx.org/LaravelCollective/html/license.svg)](https://packagist.org/packages/laravelcollective/html)
+[![Build Status](https://github.com/HMdev1/html/actions/workflows/tests.yml/badge.svg)](https://github.com/HMdev1/html/actions)
+[![Total Downloads](https://poser.pugx.org/hmdev1/html/downloads)](https://packagist.org/packages/hmdev1/html)
+[![Latest Stable Version](https://poser.pugx.org/hmdev1/html/v/stable.svg)](https://packagist.org/packages/hmdev1/html)
+[![License](https://poser.pugx.org/hmdev1/html/license.svg)](https://packagist.org/packages/hmdev1/html)
 
-Official documentation for Forms & Html for The Laravel Framework can be found at the [LaravelCollective](https://laravelcollective.com/docs) website.
+> **Fork mantenido** del paquete [LaravelCollective/html](https://github.com/LaravelCollective/html),
+> adaptado para **Laravel 13** y **PHP 8.4**.
 
-## Replacement
-If you're looking to replace this package due to it's retirement we recommend using [Shift](https://laravelshift.com/convert-laravelcollective-html-to-spatie-laravel-html)
+## Requisitos
+
+- PHP ^8.4
+- Laravel ^13.0
+
+## Instalación
+
+```bash
+composer require hmdev1/html
+```
