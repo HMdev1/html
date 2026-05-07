@@ -21,5 +21,5 @@ A documentação oficial para Forms & Html para o framework Laravel podem ser en
 ## Instalación
 
 ```bash
-composer require hmdev1/html
+composer require hmdev1/laravelcollective_html
 ```

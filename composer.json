@@ -1,11 +1,11 @@
 {
-  "name": "hmdev1/html",
+  "name": "hmdev1/laravelcollective_html",
   "description": "HTML and Form Builders for the Laravel Framework extends from Laravel Collective",
   "license": "MIT",
-  "homepage": "https://github.com/HMdev1/html",
+  "homepage": "https://github.com/HMdev1/laravelcollective_html",
   "support": {
-    "source": "https://github.com/HMdev1/html",
-    "issues": "https://github.com/HMdev1/html/issues"
+    "source": "https://github.com/HMdev1/laravelcollective_html",
+    "issues": "https://github.com/HMdev1/laravelcollective_html/issues"
   },
   "authors": [
     {
